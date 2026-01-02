@@ -1,2 +1,5 @@
-# test-2a7efe5b7b624ba5
-Test backend deployment repository
+# Test Backend Deployment
+
+## Recommended Tools
+
+**Recommended SQL Editor tool (Free):** [pgAdmin](https://www.pgadmin.org/download/)
